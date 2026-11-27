@@ -490,6 +490,7 @@
     - [9 dx闭包使用move的原因](./Rust-Dioxus-Learning/9%20dx闭包使用move的原因.md)
     - [Futures](./Rust-Dioxus-Learning/Futures.md)
     - [Handler Props](./Rust-Dioxus-Learning/Handler%20Props.md)
+    - [post 和 server 函数](./Rust-Dioxus-Learning/post%20和%20server%20函数.md)
     - [z generational-box](./Rust-Dioxus-Learning/z%20generational-box.md)
   - Windows
     - [使用 UUP 下载 Win 系统](./Windows/使用%20UUP%20下载%20Win%20系统.md)
