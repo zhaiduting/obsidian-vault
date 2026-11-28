@@ -431,6 +431,7 @@
     - [316 collect() 释疑](./Rust/316%20collect()%20释疑.md)
     - [4 带参枚举](./Rust/4%20带参枚举.md)
     - [4 结构体的方法](./Rust/4%20结构体的方法.md)
+    - [4.1 结构体的方法](./Rust/4.1%20结构体的方法.md)
     - [5.1 解构赋值 if let 和 let-else](./Rust/5.1%20解构赋值%20if%20let%20和%20let-else.md)
     - [5.2 anyhow](./Rust/5.2%20anyhow.md)
     - [5.2 thiserror](./Rust/5.2%20thiserror.md)
