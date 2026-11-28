@@ -473,6 +473,8 @@
     - [解构赋值与 mem](./Rust/解构赋值与%20mem.md)
     - [预导入 Prelude](./Rust/预导入%20Prelude.md)
   - Rust Crate
+    - [reqwest](./Rust%20Crate/reqwest.md)
+    - [rusqlite](./Rust%20Crate/rusqlite.md)
     - [serde](./Rust%20Crate/serde.md)
   - Rust-Dioxus-Learning
     - [1 安装 dioxus-cli](./Rust-Dioxus-Learning/1%20安装%20dioxus-cli.md)
