@@ -116,6 +116,7 @@ brew install act                          # 本地运行 GitHub Actions
 brew install --cask apifox                # API 开发/调试/文档工具（国产）
 brew install --cask postman               # API 开发/调试工具
 brew install tree                         # 命令行目录树工具
+
 ```
 
 #### ⚙️ 开发环境与依赖管理
@@ -125,12 +126,14 @@ brew install node                         # JavaScript 运行环境
 brew install yarn                         # Node.js 包管理器
 brew install gradle                       # Java 构建与依赖管理工具
 brew install --cask google-cloud-sdk      # Google Cloud 开发工具包
+brew install --cask herd                  # Laravel 开发环境
 ```
 
 #### 🗄️ 数据库与存储
 
 ```sh
 brew install mysql                        # 关系型数据库
+brew install --cask postgres-app          # 最流行的数据库
 
 brew tap mongodb/brew
 brew install mongodb-community            # NoSQL 数据库
@@ -146,7 +149,8 @@ brew install --cask virtualbox            # 免费跨平台虚拟机
 ```
 
 > [!WARNING]
-> brew upgrade 命令可能会升级 Parallels 到最新版，如果是大版本升级，则会导致现有激活码失效。最终决定执行 brew uninstall parallels 删除了它，改用 https://my.parallels.com/login?continue=/desktop/pdfm/downloads 手动下载了 v26 版 dmg 格式的安装包
+> brew upgrade 命令可能会升级 Parallels 到最新版，如果是大版本升级，则会导致现有激活码失效。建议执行 brew uninstall parallels 删除它，改用官网手动下载指定版本的 dmg 格式的安装包。链接为
+> https://my.parallels.com/login?continue=/desktop/pdfm/downloads
 
 虽然以下两条命令最终安装的都是 Docker Desktop，但是升级时只能使用 `brew upgrade docker-desktop` 命令，而 `brew upgrade docker` 无法升级。
 
