@@ -363,7 +363,7 @@
     - [重装或修复 macOS](./Mac/重装或修复%20macOS.md)
     - [🌐 设置标准功能键](./Mac/🌐%20设置标准功能键.md)
   - Php
-    - [创建 Laravel 项目](./Php/创建%20Laravel%20项目.md)
+    - [创建 Laravel 项目](Laravel/创建%20Laravel%20项目.md)
   - Rust
     - trait object
       - [1 特征对象](./Rust/trait%20object/1%20特征对象.md)
