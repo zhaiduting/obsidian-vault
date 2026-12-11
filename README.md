@@ -351,6 +351,9 @@
     - [暴露代码的怪异写法 arguments 0.exports 应用一例](./JS/暴露代码的怪异写法%20arguments%200.exports%20应用一例.md)
     - [构造函数显式返回 this 在 new 运算及 call 方法中的比较，兼谈 call 函数的副作用及其消除](./JS/构造函数显式返回%20this%20在%20new%20运算及%20call%20方法中的比较，兼谈%20call%20函数的副作用及其消除.md)
     - [测试 ES6 Promise 对象的链式传值](./JS/测试%20ES6%20Promise%20对象的链式传值.md)
+  - Laravel
+    - [Migrations](./Laravel/Migrations.md)
+    - [创建 Laravel 项目](./Laravel/创建%20Laravel%20项目.md)
   - Mac
     - [macOS 启动加载顺序](./Mac/macOS%20启动加载顺序.md)
     - [⌘J 统一访达窗口的设置](./Mac/⌘J%20统一访达窗口的设置.md)
@@ -362,8 +365,6 @@
     - [设置默认预览方式](./Mac/设置默认预览方式.md)
     - [重装或修复 macOS](./Mac/重装或修复%20macOS.md)
     - [🌐 设置标准功能键](./Mac/🌐%20设置标准功能键.md)
-  - Php
-    - [创建 Laravel 项目](Laravel/创建%20Laravel%20项目.md)
   - Rust
     - trait object
       - [1 特征对象](./Rust/trait%20object/1%20特征对象.md)
