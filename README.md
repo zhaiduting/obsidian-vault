@@ -307,6 +307,11 @@
       - [4、用户 tom2 文档解读](./62、db/MongoDB/4、用户%20tom2%20文档解读.md)
       - [9、卸载](./62、db/MongoDB/9、卸载.md)
       - [MongoDB 用户管理](./62、db/MongoDB/MongoDB%20用户管理.md)
+    - PostgreSQL
+      - [0 安装 Postgres.app](./62、db/PostgreSQL/0%20安装%20Postgres.app.md)
+      - [1 安装 pgAdmin](./62、db/PostgreSQL/1%20安装%20pgAdmin.md)
+      - [2 配置 pg_hba.conf](./62、db/PostgreSQL/2%20配置%20pg_hba.conf.md)
+      - [3 Lavel 配置数据库连接](./62、db/PostgreSQL/3%20Lavel%20配置数据库连接.md)
     - [MySql 安装记录](./62、db/MySql%20安装记录.md)
     - [修改密码](./62、db/修改密码.md)
     - [排序](./62、db/排序.md)
